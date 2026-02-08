@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Akash Portfolio</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(120deg,#1e3c72,#2a5298);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:80px 20px;
+}
+
+section{
+    padding:60px 20px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    padding:25px;
+    border-radius:15px;
+    margin:20px 0;
+    transition:transform .4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* contact box animation */
+#contactBox{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .6s ease;
+    margin-top:20px;
+}
+
+#contactBox.show{
+    max-height:200px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Akash Gowda G</h1>
+<p>BCA Student | Aspiring Data Analyst</p>
+
+<button onclick="contact()">Contact Me</button>
+
+<div id="contactBox">
+<p>Email: akashgowdag05@gmail.com</p>
+<p>Phone: 6360730870</p>
+<p>LinkedIn: linkedin.com/in/akashgowdag</p>
+</div>
+
+</header>
+
+<section class="container">
+<div class="card">
+<h2>About Me</h2>
+<p>I am a BCA student interested in Data Analytics and Web Development, learning Python, SQL and Power BI.</p>
+</div>
+</section>
+
+<section class="container">
+<div class="card">
+<h2>Skills</h2>
+<p>Python | SQL | Power BI | HTML | CSS | C</p>
+</div>
+</section>
+
+<section class="container">
+<div class="card">
+<h2>Education</h2>
+<p>BCA - Tumkur University (2023–2026)</p>
+</div>
+</section>
+
+<script>
+function contact(){
+    document.getElementById("contactBox").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
